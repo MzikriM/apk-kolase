@@ -32,4 +32,4 @@ npm install
 npx cap sync
 npx cap open android
 ```
-![Progres belajar](progres.svg)
+![Banner](banner.svg)
