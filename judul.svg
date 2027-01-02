@@ -11,5 +11,5 @@ tspan:nth-child(7){animation-delay:.9s}
 @keyframes muncul{0%{opacity:0}10%,75%{opacity:1}90%,100%{opacity:0}}
 </style>
 <rect width="800" height="120" rx="16" fill="#FAFAF8"/>
-<text x="400" y="85" text-anchor="middle"><tspan>k</tspan><tspan>o</tspan><tspan>l</tspan><tspan>a</tspan><tspan>s</tspan><tspan>e</tspan><tspan>.</tspan></text>
+<text x="400" y="85" text-anchor="middle"><tspan>K</tspan><tspan>o</tspan><tspan>l</tspan><tspan>a</tspan><tspan>s</tspan><tspan>e</tspan><tspan></tspan></text>
 </svg>
