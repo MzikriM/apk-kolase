@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260">
+<style>
+text{font-family:'Plus Jakarta Sans',Segoe UI,Arial,sans-serif;fill:#161616}
+.k{animation:m 4s ease-in-out infinite;transform-box:fill-box}
+.b{animation-delay:.25s}.c{animation-delay:.5s}
+@keyframes m{0%{opacity:0;transform:translateY(24px)}20%,85%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+</style>
+<rect width="800" height="260" rx="16" fill="#FAFAF8" stroke="#E6E6E3"/>
+<text x="60" y="130" font-size="72" font-weight="700">kolase.</text>
+<text x="62" y="172" font-size="20">Gabung foto, langsung jadi story.</text>
+<rect x="580" y="30" width="130" height="200" rx="8" fill="#fff" stroke="#161616" stroke-width="2"/>
+<rect class="k" x="590" y="40" width="110" height="56" fill="#161616"/>
+<rect class="k b" x="590" y="102" width="110" height="56" fill="#9a9a95"/>
+<rect class="k c" x="590" y="164" width="110" height="56" fill="#d2d2cc"/>
+</svg>
