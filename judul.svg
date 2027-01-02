@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120">
+<style>
+text{font-family:'Segoe UI',Arial,sans-serif;font-size:72px;font-weight:700;fill:#161616}
+tspan{opacity:0;animation:muncul 4s infinite}
+tspan:nth-child(2){animation-delay:.15s}
+tspan:nth-child(3){animation-delay:.3s}
+tspan:nth-child(4){animation-delay:.45s}
+tspan:nth-child(5){animation-delay:.6s}
+tspan:nth-child(6){animation-delay:.75s}
+tspan:nth-child(7){animation-delay:.9s}
+@keyframes muncul{0%{opacity:0}10%,75%{opacity:1}90%,100%{opacity:0}}
+</style>
+<rect width="800" height="120" rx="16" fill="#FAFAF8"/>
+<text x="400" y="85" text-anchor="middle"><tspan>k</tspan><tspan>o</tspan><tspan>l</tspan><tspan>a</tspan><tspan>s</tspan><tspan>e</tspan><tspan>.</tspan></text>
+</svg>
