@@ -32,7 +32,4 @@ npm install
 npx cap sync
 npx cap open android
 ```
-
-<p align="center">
-  <img src="assets/editor.png" alt="Tampilan editor" width="250">
-</p>
+![Progres belajar](progres.svg)
