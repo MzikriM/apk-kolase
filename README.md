@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="kolase. - gabung foto jadi story" width="100%">
-</p>
+![Judul](judul.svg)
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-161616" alt="HTML CSS JS">
